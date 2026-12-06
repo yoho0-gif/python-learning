@@ -1,0 +1,137 @@
+{
+  "summary": {
+    "total_cases": 3,
+    "metrics": {
+      "answer_relevance": {
+        "evaluated_cases": 2,
+        "average_score": 4.5
+      },
+      "faithfulness": {
+        "evaluated_cases": 2,
+        "average_score": 0.9
+      },
+      "context_relevance": {
+        "evaluated_cases": 2,
+        "average_score": 0.8
+      },
+      "citation_validity": {
+        "evaluated_cases": 3,
+        "average_score": 0.5
+      }
+    },
+    "citation_summary": {
+      "evaluated_cases": 3,
+      "total_claims": 5,
+      "valid_claims": 3,
+      "invalid_claims": 1,
+      "missing_claims": 1,
+      "citation_validity_score": 0.6
+    }
+  },
+  "results": [
+    {
+      "question": "勞工正常工作時間一天最多幾小時？",
+      "answer_relevance": 5,
+      "faithfulness": 1.0,
+      "context_relevance": 0.9,
+      "citation_validity": 1.0,
+      "citation_evaluation": {
+        "total_claims": 2,
+        "valid_claims": 2,
+        "invalid_claims": 0,
+        "missing_claims": 0,
+        "citation_validity_score": 1.0,
+        "results": [
+          {
+            "claim": "每日正常工作時間不得超過 8 小時。",
+            "citation_ids": [
+              "source_01"
+            ],
+            "valid_citations": [
+              "source_01"
+            ],
+            "invalid_citations": [],
+            "status": "valid"
+          },
+          {
+            "claim": "每週正常工作時間不得超過 40 小時。",
+            "citation_ids": [
+              "source_02"
+            ],
+            "valid_citations": [
+              "source_02"
+            ],
+            "invalid_citations": [],
+            "status": "valid"
+          }
+        ]
+      },
+      "errors": {}
+    },
+    {
+      "question": "勞工一週正常工作時間最多幾小時？",
+      "answer_relevance": 4,
+      "faithfulness": 0.8,
+      "context_relevance": 0.7,
+      "citation_validity": 0.5,
+      "citation_evaluation": {
+        "total_claims": 2,
+        "valid_claims": 1,
+        "invalid_claims": 1,
+        "missing_claims": 0,
+        "citation_validity_score": 0.5,
+        "results": [
+          {
+            "claim": "每週正常工作時間不得超過 40 小時。",
+            "citation_ids": [
+              "source_01"
+            ],
+            "valid_citations": [
+              "source_01"
+            ],
+            "invalid_citations": [],
+            "status": "valid"
+          },
+          {
+            "claim": "每天可以工作 12 小時。",
+            "citation_ids": [
+              "source_99"
+            ],
+            "valid_citations": [],
+            "invalid_citations": [
+              "source_99"
+            ],
+            "status": "invalid"
+          }
+        ]
+      },
+      "errors": {}
+    },
+    {
+      "question": "超出正常工時如何處理？",
+      "answer_relevance": null,
+      "faithfulness": null,
+      "context_relevance": null,
+      "citation_validity": 0.0,
+      "citation_evaluation": {
+        "total_claims": 1,
+        "valid_claims": 0,
+        "invalid_claims": 0,
+        "missing_claims": 1,
+        "citation_validity_score": 0.0,
+        "results": [
+          {
+            "claim": "超時工作應依規定計算加班費。",
+            "citation_ids": [],
+            "valid_citations": [],
+            "invalid_citations": [],
+            "status": "missing"
+          }
+        ]
+      },
+      "errors": {
+        "generation": "尚未執行模型評估"
+      }
+    }
+  ]
+}

@@ -1,7 +1,10 @@
+import time
+import uuid
 
-from typing import Any
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
+
+from logging_config import logger
 from pydantic import BaseModel, Field
 
 from evaluation.answer_relevance import (
@@ -23,6 +26,53 @@ app = FastAPI(
     description="Evaluate relevance, faithfulness and citations.",
     version="1.0.0",
 )
+
+@app.middleware("http")
+async def logging_middleware(request: Request, call_next):
+    # 產生唯一 Request ID
+    request_id = str(uuid.uuid4())
+
+    # 記錄開始時間
+    start_time = time.perf_counter()
+
+    # 將 Request ID 存入 request.state
+    request.state.request_id = request_id
+
+    logger.info(
+        f"REQUEST START | "
+        f"request_id={request_id} | "
+        f"method={request.method} | "
+        f"path={request.url.path}"
+    )
+
+    try:
+        response = await call_next(request)
+
+        # 計算執行時間
+        process_time = time.perf_counter() - start_time
+
+        response.headers["X-Request-ID"] = request_id
+
+        logger.info(
+            f"REQUEST END | "
+            f"request_id={request_id} | "
+            f"status_code={response.status_code} | "
+            f"process_time={process_time:.4f}s"
+        )
+
+        return response
+
+    except Exception:
+        process_time = time.perf_counter() - start_time
+
+        logger.exception(
+            f"REQUEST FAILED | "
+            f"request_id={request_id} | "
+            f"process_time={process_time:.4f}s"
+        )
+
+        raise
+
 
 
 # ---------- Request Models ----------
@@ -61,29 +111,61 @@ class CitationRequest(BaseModel):
 # ---------- Health Check ----------
 
 @app.get("/health")
-def health_check():
+def health_check(request: Request):
+    request_id = request.state.request_id
+
+    logger.info(
+        f"HEALTH CHECK SUCCESS | "
+        f"request_id={request_id}"
+    )
+
     return {
         "status": "ok",
         "service": "RAG Evaluation API",
+        "request_id": request_id,
     }
-
 
 # ---------- Answer Relevance ----------
 
 @app.post("/evaluate/relevance")
-def evaluate_relevance(request: RelevanceRequest):
+def evaluate_relevance(
+    request: RelevanceRequest,
+    http_request: Request,
+):
+    request_id = http_request.state.request_id
+    start_time = time.perf_counter()
+
     try:
         result = evaluate_answer_relevance(
             question=request.question,
             answer=request.answer,
         )
+
+        elapsed_time = time.perf_counter() - start_time
+
+        logger.info(
+            f"ENDPOINT SUCCESS | "
+            f"endpoint=/evaluate/relevance | "
+            f"request_id={request_id} | "
+            f"elapsed_time={elapsed_time:.4f}s"
+        )
+
         return result
 
-    except Exception as exc:
+    except Exception:
+        elapsed_time = time.perf_counter() - start_time
+
+        logger.exception(
+            f"ENDPOINT FAILED | "
+            f"endpoint=/evaluate/relevance | "
+            f"request_id={request_id} | "
+            f"elapsed_time={elapsed_time:.4f}s"
+        )
+
         raise HTTPException(
             status_code=503,
             detail="Relevance evaluation service unavailable.",
-        ) from exc
+        )
 
 
 # ---------- Faithfulness ----------
@@ -91,53 +173,135 @@ def evaluate_relevance(request: RelevanceRequest):
 @app.post("/evaluate/faithfulness")
 def evaluate_faithfulness_api(
     request: FaithfulnessRequest,
+    http_request: Request,
 ):
+    request_id = http_request.state.request_id
+    start_time = time.perf_counter()
+
     try:
-        return evaluate_faithfulness(
+        result = evaluate_faithfulness(
             question=request.question,
             context=request.context,
             answer=request.answer,
         )
 
-    except Exception as exc:
+        elapsed_time = time.perf_counter() - start_time
+
+        logger.info(
+            f"ENDPOINT SUCCESS | "
+            f"endpoint=/evaluate/faithfulness | "
+            f"request_id={request_id} | "
+            f"elapsed_time={elapsed_time:.4f}s"
+        )
+
+        return result
+
+    except Exception:
+        elapsed_time = time.perf_counter() - start_time
+
+        logger.exception(
+            f"ENDPOINT FAILED | "
+            f"endpoint=/evaluate/faithfulness | "
+            f"request_id={request_id} | "
+            f"elapsed_time={elapsed_time:.4f}s"
+        )
+
         raise HTTPException(
             status_code=503,
             detail="Faithfulness evaluation service unavailable.",
-        ) from exc
-
+        )
 
 # ---------- Context Relevance ----------
 
 @app.post("/evaluate/context")
-def evaluate_context_api(request: ContextRequest):
+def evaluate_context_api(
+    request: ContextRequest,
+    http_request: Request,
+):
+    request_id = http_request.state.request_id
+    start_time = time.perf_counter()
+
     try:
-        return evaluate_retrieved_contexts(
+        result = evaluate_retrieved_contexts(
             question=request.question,
             contexts=request.contexts,
         )
 
-    except Exception as exc:
+        elapsed_time = time.perf_counter() - start_time
+
+        logger.info(
+            f"ENDPOINT SUCCESS | "
+            f"endpoint=/evaluate/context | "
+            f"request_id={request_id} | "
+            f"elapsed_time={elapsed_time:.4f}s"
+        )
+
+        return result
+
+    except Exception:
+        elapsed_time = time.perf_counter() - start_time
+
+        logger.exception(
+            f"ENDPOINT FAILED | "
+            f"endpoint=/evaluate/context | "
+            f"request_id={request_id} | "
+            f"elapsed_time={elapsed_time:.4f}s"
+        )
+
         raise HTTPException(
             status_code=503,
             detail="Context evaluation service unavailable.",
-        ) from exc
+        )
 
 
 # ---------- Citation Validity ----------
 
 @app.post("/evaluate/citation")
-def evaluate_citation_api(request: CitationRequest):
-    answer_claims = [
-        item.model_dump()
-        for item in request.answer_claims
-    ]
+def evaluate_citation_api(
+    request: CitationRequest,
+    http_request: Request,
+):
+    request_id = http_request.state.request_id
+    start_time = time.perf_counter()
 
-    retrieved_sources = [
-        item.model_dump()
-        for item in request.retrieved_sources
-    ]
+    try:
+        answer_claims = [
+            item.model_dump()
+            for item in request.answer_claims
+        ]
 
-    return evaluate_citation_validity(
-        answer_claims=answer_claims,
-        retrieved_sources=retrieved_sources,
-    )
+        retrieved_sources = [
+            item.model_dump()
+            for item in request.retrieved_sources
+        ]
+
+        result = evaluate_citation_validity(
+            answer_claims=answer_claims,
+            retrieved_sources=retrieved_sources,
+        )
+
+        elapsed_time = time.perf_counter() - start_time
+
+        logger.info(
+            f"ENDPOINT SUCCESS | "
+            f"endpoint=/evaluate/citation | "
+            f"request_id={request_id} | "
+            f"elapsed_time={elapsed_time:.4f}s"
+        )
+
+        return result
+
+    except Exception:
+        elapsed_time = time.perf_counter() - start_time
+
+        logger.exception(
+            f"ENDPOINT FAILED | "
+            f"endpoint=/evaluate/citation | "
+            f"request_id={request_id} | "
+            f"elapsed_time={elapsed_time:.4f}s"
+        )
+
+        raise HTTPException(
+            status_code=503,
+            detail="Citation evaluation service unavailable.",
+        )

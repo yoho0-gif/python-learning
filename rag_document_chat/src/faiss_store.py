@@ -2,10 +2,12 @@ import faiss
 import numpy as np
 import json
 import os
+from pathlib import Path
 
-INDEX_PATH = "rag_document_chat/faiss_index.bin"
-TEXTS_PATH = "rag_document_chat/faiss_texts.json"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
+INDEX_PATH = str(PROJECT_ROOT / "faiss_index.bin")
+TEXTS_PATH = str(PROJECT_ROOT / "faiss_texts.json")
 stored_texts = []
 
 def build_chunks(chunks):

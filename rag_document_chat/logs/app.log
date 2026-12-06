@@ -1,0 +1,82 @@
+2026-12-01 12:35:17 | INFO | rag_app | RAG 系統啟動成功
+2026-12-01 12:35:17 | WARNING | rag_app | 這是 WARNING 訊息
+2026-12-01 12:35:17 | ERROR | rag_app | 這是 ERROR 訊息
+2026-12-01 12:35:17 | ERROR | rag_app | 發生除法錯誤
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\test_logging.py", line 10, in <module>
+    result = 10 / 0
+             ~~~^~~
+ZeroDivisionError: division by zero
+2026-12-01 15:23:10 | INFO | rag_app | REQUEST START | request_id=82d39d7f-02e4-4f8f-9c0e-af6a0bed6610 | method=GET | path=/docs
+2026-12-01 15:23:10 | INFO | rag_app | REQUEST END | request_id=82d39d7f-02e4-4f8f-9c0e-af6a0bed6610 | status_code=200 | process_time=0.0184s
+2026-12-01 15:23:10 | INFO | rag_app | REQUEST START | request_id=5f0a3189-c734-42f6-b8c8-9f827ddd42e4 | method=GET | path=/openapi.json
+2026-12-01 15:23:10 | INFO | rag_app | REQUEST END | request_id=5f0a3189-c734-42f6-b8c8-9f827ddd42e4 | status_code=200 | process_time=0.0711s
+2026-12-01 15:23:27 | INFO | rag_app | REQUEST START | request_id=ca096b2e-2a9d-4e04-90ac-e20881e3474a | method=GET | path=/health
+2026-12-01 15:23:27 | INFO | rag_app | REQUEST END | request_id=ca096b2e-2a9d-4e04-90ac-e20881e3474a | status_code=200 | process_time=0.0063s
+2026-12-01 15:23:37 | INFO | rag_app | REQUEST START | request_id=8a287cfe-6d92-47ce-b76b-ab2b972e3262 | method=GET | path=/health
+2026-12-01 15:23:37 | INFO | rag_app | REQUEST END | request_id=8a287cfe-6d92-47ce-b76b-ab2b972e3262 | status_code=200 | process_time=0.0009s
+2026-12-01 16:02:41 | INFO | rag_app | REQUEST START | request_id=916985ef-ab98-44e6-83ea-0e5f253a86fb | method=GET | path=/docs
+2026-12-01 16:02:41 | INFO | rag_app | REQUEST END | request_id=916985ef-ab98-44e6-83ea-0e5f253a86fb | status_code=200 | process_time=0.0017s
+2026-12-01 16:02:41 | INFO | rag_app | REQUEST START | request_id=b397bfcb-4f5d-4631-b15c-279b13a108e9 | method=GET | path=/openapi.json
+2026-12-01 16:02:41 | INFO | rag_app | REQUEST END | request_id=b397bfcb-4f5d-4631-b15c-279b13a108e9 | status_code=200 | process_time=0.0215s
+2026-12-01 16:03:13 | INFO | rag_app | REQUEST START | request_id=fb5adfb2-238c-4e53-a397-20966597fb60 | method=GET | path=/health
+2026-12-01 16:03:13 | INFO | rag_app | HEALTH CHECK SUCCESS | request_id=fb5adfb2-238c-4e53-a397-20966597fb60
+2026-12-01 16:03:13 | INFO | rag_app | REQUEST END | request_id=fb5adfb2-238c-4e53-a397-20966597fb60 | status_code=200 | process_time=0.0034s
+2026-12-01 16:42:00 | INFO | rag_app | REQUEST START | request_id=28323249-7c42-4274-a3b2-da2b1ce4c521 | method=GET | path=/docs
+2026-12-01 16:42:00 | INFO | rag_app | REQUEST END | request_id=28323249-7c42-4274-a3b2-da2b1ce4c521 | status_code=200 | process_time=0.0014s
+2026-12-01 16:42:00 | INFO | rag_app | REQUEST START | request_id=fd9a6658-baf3-4d1e-9452-d6840625a03c | method=GET | path=/openapi.json
+2026-12-01 16:42:00 | INFO | rag_app | REQUEST END | request_id=fd9a6658-baf3-4d1e-9452-d6840625a03c | status_code=200 | process_time=0.0214s
+2026-12-01 16:43:09 | INFO | rag_app | REQUEST START | request_id=9071a9d2-b035-4bc8-a775-71a02962a434 | method=GET | path=/health
+2026-12-01 16:43:09 | INFO | rag_app | HEALTH CHECK SUCCESS | request_id=9071a9d2-b035-4bc8-a775-71a02962a434
+2026-12-01 16:43:09 | INFO | rag_app | REQUEST END | request_id=9071a9d2-b035-4bc8-a775-71a02962a434 | status_code=200 | process_time=0.0029s
+2026-12-01 16:43:09 | INFO | rag_app | REQUEST START | request_id=ec2b2e0e-db02-4570-9cd2-cd182f52e3c4 | method=GET | path=/favicon.ico
+2026-12-01 16:43:09 | INFO | rag_app | REQUEST END | request_id=ec2b2e0e-db02-4570-9cd2-cd182f52e3c4 | status_code=404 | process_time=0.0009s
+2026-12-01 16:47:44 | INFO | rag_app | REQUEST START | request_id=760e1d6e-237c-4022-b4b6-9c657e2a0601 | method=GET | path=/docs
+2026-12-01 16:47:44 | INFO | rag_app | REQUEST END | request_id=760e1d6e-237c-4022-b4b6-9c657e2a0601 | status_code=200 | process_time=0.0031s
+2026-12-01 16:47:44 | INFO | rag_app | REQUEST START | request_id=a740b9cb-f444-4cf0-8b78-7fbdb04d7ddc | method=GET | path=/openapi.json
+2026-12-01 16:47:44 | INFO | rag_app | REQUEST END | request_id=a740b9cb-f444-4cf0-8b78-7fbdb04d7ddc | status_code=200 | process_time=0.0216s
+2026-12-01 16:47:47 | INFO | rag_app | REQUEST START | request_id=18ad14a6-7d70-4a3f-ad95-79e29c458a6e | method=GET | path=/health
+2026-12-01 16:47:47 | INFO | rag_app | HEALTH CHECK SUCCESS | request_id=18ad14a6-7d70-4a3f-ad95-79e29c458a6e
+2026-12-01 16:47:47 | INFO | rag_app | REQUEST END | request_id=18ad14a6-7d70-4a3f-ad95-79e29c458a6e | status_code=200 | process_time=0.0026s
+2026-12-02 15:47:50 | INFO | rag_app | REQUEST START | request_id=05f47d27-6c44-4692-a8e9-60834ccf2286 | method=GET | path=/docs
+2026-12-02 15:47:50 | INFO | rag_app | REQUEST END | request_id=05f47d27-6c44-4692-a8e9-60834ccf2286 | status_code=200 | process_time=0.0195s
+2026-12-04 08:24:43 | INFO | rag_app | REQUEST START | request_id=031c79f1-ee1a-43f5-960a-87dc9d48b7d9 | method=GET | path=/docs
+2026-12-04 08:24:43 | INFO | rag_app | REQUEST END | request_id=031c79f1-ee1a-43f5-960a-87dc9d48b7d9 | status_code=200 | process_time=0.0010s
+2026-12-04 08:24:43 | INFO | rag_app | REQUEST START | request_id=40226b12-59b1-481f-82d1-b38f8cd64625 | method=GET | path=/openapi.json
+2026-12-04 08:24:43 | INFO | rag_app | REQUEST END | request_id=40226b12-59b1-481f-82d1-b38f8cd64625 | status_code=200 | process_time=0.0240s
+2026-12-05 16:46:09 | INFO | rag_app | REQUEST START | request_id=3e74429a-0414-49ac-a753-f2a7b6bc6900 | method=GET | path=/health
+2026-12-05 16:46:09 | INFO | rag_app | HEALTH CHECK SUCCESS | request_id=3e74429a-0414-49ac-a753-f2a7b6bc6900
+2026-12-05 16:46:09 | INFO | rag_app | REQUEST END | request_id=3e74429a-0414-49ac-a753-f2a7b6bc6900 | status_code=200 | process_time=0.0547s
+2026-12-06 16:39:43 | INFO | rag_app | REQUEST START | request_id=a2fc45b8-ca55-455e-b7c7-fade64cfc772 | method=POST | path=/evaluate/faithfulness
+2026-12-06 16:39:46 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/faithfulness | request_id=a2fc45b8-ca55-455e-b7c7-fade64cfc772 | elapsed_time=3.3817s
+2026-12-06 16:39:46 | INFO | rag_app | REQUEST END | request_id=a2fc45b8-ca55-455e-b7c7-fade64cfc772 | status_code=200 | process_time=3.4285s
+2026-12-06 16:43:25 | INFO | rag_app | REQUEST START | request_id=22ddd9c8-dc42-48f4-be74-a5ca8525c72b | method=POST | path=/evaluate/context
+2026-12-06 16:43:38 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/context | request_id=22ddd9c8-dc42-48f4-be74-a5ca8525c72b | elapsed_time=12.9987s
+2026-12-06 16:43:38 | INFO | rag_app | REQUEST END | request_id=22ddd9c8-dc42-48f4-be74-a5ca8525c72b | status_code=200 | process_time=13.0019s
+2026-12-06 16:43:42 | INFO | rag_app | REQUEST START | request_id=dcd5c8a7-5abe-4106-8633-4379b14fef88 | method=POST | path=/evaluate/context
+2026-12-06 16:44:20 | INFO | rag_app | REQUEST START | request_id=275e6182-a839-49ef-9182-9382303157b2 | method=GET | path=/docs
+2026-12-06 16:44:20 | INFO | rag_app | REQUEST END | request_id=275e6182-a839-49ef-9182-9382303157b2 | status_code=200 | process_time=0.0007s
+2026-12-06 16:44:20 | INFO | rag_app | REQUEST START | request_id=4d582432-adf3-4ea8-a21b-1870fe5514a3 | method=GET | path=/openapi.json
+2026-12-06 16:44:20 | INFO | rag_app | REQUEST END | request_id=4d582432-adf3-4ea8-a21b-1870fe5514a3 | status_code=200 | process_time=0.0242s
+2026-12-06 16:44:28 | INFO | rag_app | REQUEST START | request_id=489c8f3b-01b7-49e5-87e6-654e76e72f8e | method=POST | path=/evaluate/context
+2026-12-06 16:44:34 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/context | request_id=dcd5c8a7-5abe-4106-8633-4379b14fef88 | elapsed_time=52.1925s
+2026-12-06 16:44:34 | INFO | rag_app | REQUEST END | request_id=dcd5c8a7-5abe-4106-8633-4379b14fef88 | status_code=200 | process_time=52.1945s
+2026-12-06 16:45:06 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/context | request_id=489c8f3b-01b7-49e5-87e6-654e76e72f8e | elapsed_time=38.3897s
+2026-12-06 16:45:06 | INFO | rag_app | REQUEST END | request_id=489c8f3b-01b7-49e5-87e6-654e76e72f8e | status_code=200 | process_time=38.3920s
+2026-12-06 16:46:48 | INFO | rag_app | REQUEST START | request_id=9db4e0c0-ce27-4e60-8e4d-6a95ec796d66 | method=POST | path=/evaluate/context
+2026-12-06 16:47:08 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/context | request_id=9db4e0c0-ce27-4e60-8e4d-6a95ec796d66 | elapsed_time=20.3903s
+2026-12-06 16:47:08 | INFO | rag_app | REQUEST END | request_id=9db4e0c0-ce27-4e60-8e4d-6a95ec796d66 | status_code=200 | process_time=20.3938s
+2026-12-06 16:47:28 | INFO | rag_app | REQUEST START | request_id=655f94d4-bd76-4a25-8b80-492dd959d0ec | method=POST | path=/evaluate/context
+2026-12-06 16:47:40 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/context | request_id=655f94d4-bd76-4a25-8b80-492dd959d0ec | elapsed_time=12.0754s
+2026-12-06 16:47:40 | INFO | rag_app | REQUEST END | request_id=655f94d4-bd76-4a25-8b80-492dd959d0ec | status_code=200 | process_time=12.0777s
+2026-12-06 16:48:44 | INFO | rag_app | REQUEST START | request_id=7d82e807-cec5-49e7-a2a1-56c364fb7f8e | method=POST | path=/evaluate/citation
+2026-12-06 16:48:44 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/citation | request_id=7d82e807-cec5-49e7-a2a1-56c364fb7f8e | elapsed_time=0.0001s
+2026-12-06 16:48:44 | INFO | rag_app | REQUEST END | request_id=7d82e807-cec5-49e7-a2a1-56c364fb7f8e | status_code=200 | process_time=0.0051s
+2026-12-06 16:48:47 | INFO | rag_app | REQUEST START | request_id=77e3c3e6-4432-40c5-b959-8c4da2a917a7 | method=POST | path=/evaluate/citation
+2026-12-06 16:48:47 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/citation | request_id=77e3c3e6-4432-40c5-b959-8c4da2a917a7 | elapsed_time=0.0000s
+2026-12-06 16:48:47 | INFO | rag_app | REQUEST END | request_id=77e3c3e6-4432-40c5-b959-8c4da2a917a7 | status_code=200 | process_time=0.0021s
+2026-12-06 16:49:37 | INFO | rag_app | REQUEST START | request_id=4ec34d13-8a3f-4751-afd8-8a519a872c7c | method=POST | path=/evaluate/context
+2026-12-06 16:49:37 | INFO | rag_app | REQUEST END | request_id=4ec34d13-8a3f-4751-afd8-8a519a872c7c | status_code=422 | process_time=0.0031s
+2026-12-06 16:50:30 | INFO | rag_app | REQUEST START | request_id=5c514dd2-6e13-4051-9b5c-7f918913ef59 | method=POST | path=/evaluate/relevance
+2026-12-06 16:50:35 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/relevance | request_id=5c514dd2-6e13-4051-9b5c-7f918913ef59 | elapsed_time=4.6933s
+2026-12-06 16:50:35 | INFO | rag_app | REQUEST END | request_id=5c514dd2-6e13-4051-9b5c-7f918913ef59 | status_code=200 | process_time=4.6958s

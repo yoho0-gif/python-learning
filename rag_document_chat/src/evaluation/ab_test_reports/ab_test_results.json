@@ -1,0 +1,624 @@
+{
+    "generated_at": "2026-11-30T07:49:31",
+    "total_cases": 5,
+    "experiments": {
+        "A": {
+            "top_k": 3,
+            "summary": {
+                "total_cases": 5,
+                "hit_rate": 1.0,
+                "mrr": 1.0,
+                "average_retrieved_chunks": 3.0,
+                "average_precision": 0.3333333333333333,
+                "average_duplicate_rate": 0.0,
+                "source_distribution": {
+                    "Labor_Standards_Act.pdf": {
+                        "count": 14,
+                        "average_ratio": 0.9333333333333332
+                    },
+                    "Labor_Retirement_Pensions_Act.pdf": {
+                        "count": 1,
+                        "average_ratio": 0.06666666666666667
+                    }
+                }
+            },
+            "results": [
+                {
+                    "question": "依照勞動基準法，一般勞工每日及每週的正常工作時間上限是多少？",
+                    "expected_source": "Labor_Standards_Act.pdf",
+                    "expected_article": "第30條",
+                    "top_k": 3,
+                    "metrics": {
+                        "hit": true,
+                        "reciprocal_rank": 1.0,
+                        "first_relevant_rank": 1,
+                        "relevant_count": 1,
+                        "retrieved_count": 3,
+                        "precision_at_k": 0.3333333333333333
+                    },
+                    "duplicate_analysis": {
+                        "total_chunks": 3,
+                        "unique_chunks": 3,
+                        "duplicate_count": 0,
+                        "duplicate_rate": 0.0
+                    },
+                    "source_distribution": {
+                        "Labor_Standards_Act.pdf": {
+                            "count": 3,
+                            "ratio": 1.0
+                        }
+                    },
+                    "hit": true,
+                    "reciprocal_rank": 1.0,
+                    "first_relevant_rank": 1,
+                    "retrieved_count": 3,
+                    "retrieved_items": [
+                        {
+                            "rank": 1,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 30 條",
+                            "distance": 0.14299044013023376
+                        },
+                        {
+                            "rank": 2,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 47 條",
+                            "distance": 0.1711134910583496
+                        },
+                        {
+                            "rank": 3,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "Chunk 1",
+                            "distance": 0.1827467978000641
+                        }
+                    ]
+                },
+                {
+                    "question": "雇主要求勞工平日加班，延長工作時間在前2小時內及再延長2小時內，加班費應如何計算？",
+                    "expected_source": "Labor_Standards_Act.pdf",
+                    "expected_article": "第24條",
+                    "top_k": 3,
+                    "metrics": {
+                        "hit": true,
+                        "reciprocal_rank": 1.0,
+                        "first_relevant_rank": 1,
+                        "relevant_count": 1,
+                        "retrieved_count": 3,
+                        "precision_at_k": 0.3333333333333333
+                    },
+                    "duplicate_analysis": {
+                        "total_chunks": 3,
+                        "unique_chunks": 3,
+                        "duplicate_count": 0,
+                        "duplicate_rate": 0.0
+                    },
+                    "source_distribution": {
+                        "Labor_Standards_Act.pdf": {
+                            "count": 3,
+                            "ratio": 1.0
+                        }
+                    },
+                    "hit": true,
+                    "reciprocal_rank": 1.0,
+                    "first_relevant_rank": 1,
+                    "retrieved_count": 3,
+                    "retrieved_items": [
+                        {
+                            "rank": 1,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 24 條",
+                            "distance": 0.12371271848678589
+                        },
+                        {
+                            "rank": 2,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 32 條",
+                            "distance": 0.17154477536678314
+                        },
+                        {
+                            "rank": 3,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 30 條",
+                            "distance": 0.19832363724708557
+                        }
+                    ]
+                },
+                {
+                    "question": "一般勞工每7天應有幾天休息？例假與休息日有什麼差別？",
+                    "expected_source": "Labor_Standards_Act.pdf",
+                    "expected_article": "第36條",
+                    "top_k": 3,
+                    "metrics": {
+                        "hit": true,
+                        "reciprocal_rank": 1.0,
+                        "first_relevant_rank": 1,
+                        "relevant_count": 1,
+                        "retrieved_count": 3,
+                        "precision_at_k": 0.3333333333333333
+                    },
+                    "duplicate_analysis": {
+                        "total_chunks": 3,
+                        "unique_chunks": 3,
+                        "duplicate_count": 0,
+                        "duplicate_rate": 0.0
+                    },
+                    "source_distribution": {
+                        "Labor_Standards_Act.pdf": {
+                            "count": 3,
+                            "ratio": 1.0
+                        }
+                    },
+                    "hit": true,
+                    "reciprocal_rank": 1.0,
+                    "first_relevant_rank": 1,
+                    "retrieved_count": 3,
+                    "retrieved_items": [
+                        {
+                            "rank": 1,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 36 條",
+                            "distance": 0.11614511907100677
+                        },
+                        {
+                            "rank": 2,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第三十六條",
+                            "distance": 0.16255146265029907
+                        },
+                        {
+                            "rank": 3,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 35 條",
+                            "distance": 0.1908048689365387
+                        }
+                    ]
+                },
+                {
+                    "question": "勞工在同一雇主處工作滿6個月但未滿1年，可以享有幾天特別休假？",
+                    "expected_source": "Labor_Standards_Act.pdf",
+                    "expected_article": "第38條",
+                    "top_k": 3,
+                    "metrics": {
+                        "hit": true,
+                        "reciprocal_rank": 1.0,
+                        "first_relevant_rank": 1,
+                        "relevant_count": 1,
+                        "retrieved_count": 3,
+                        "precision_at_k": 0.3333333333333333
+                    },
+                    "duplicate_analysis": {
+                        "total_chunks": 3,
+                        "unique_chunks": 3,
+                        "duplicate_count": 0,
+                        "duplicate_rate": 0.0
+                    },
+                    "source_distribution": {
+                        "Labor_Standards_Act.pdf": {
+                            "count": 2,
+                            "ratio": 0.6666666666666666
+                        },
+                        "Labor_Retirement_Pensions_Act.pdf": {
+                            "count": 1,
+                            "ratio": 0.3333333333333333
+                        }
+                    },
+                    "hit": true,
+                    "reciprocal_rank": 1.0,
+                    "first_relevant_rank": 1,
+                    "retrieved_count": 3,
+                    "retrieved_items": [
+                        {
+                            "rank": 1,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 38 條",
+                            "distance": 0.11526285111904144
+                        },
+                        {
+                            "rank": 2,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第三十六條",
+                            "distance": 0.19294314086437225
+                        },
+                        {
+                            "rank": 3,
+                            "source": "Labor_Retirement_Pensions_Act.pdf",
+                            "article": "第十三條",
+                            "distance": 0.20001789927482605
+                        }
+                    ]
+                },
+                {
+                    "question": "雇主因符合勞動基準法第11條所定事由終止勞動契約時，勞工已工作2年但未滿3年，應提前多久預告？若未依法預告，雇主應如何處理？",
+                    "expected_source": "Labor_Standards_Act.pdf",
+                    "expected_article": "第16條",
+                    "top_k": 3,
+                    "metrics": {
+                        "hit": true,
+                        "reciprocal_rank": 1.0,
+                        "first_relevant_rank": 1,
+                        "relevant_count": 1,
+                        "retrieved_count": 3,
+                        "precision_at_k": 0.3333333333333333
+                    },
+                    "duplicate_analysis": {
+                        "total_chunks": 3,
+                        "unique_chunks": 3,
+                        "duplicate_count": 0,
+                        "duplicate_rate": 0.0
+                    },
+                    "source_distribution": {
+                        "Labor_Standards_Act.pdf": {
+                            "count": 3,
+                            "ratio": 1.0
+                        }
+                    },
+                    "hit": true,
+                    "reciprocal_rank": 1.0,
+                    "first_relevant_rank": 1,
+                    "retrieved_count": 3,
+                    "retrieved_items": [
+                        {
+                            "rank": 1,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 16 條",
+                            "distance": 0.11643554270267487
+                        },
+                        {
+                            "rank": 2,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 11 條",
+                            "distance": 0.14228831231594086
+                        },
+                        {
+                            "rank": 3,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 15 條",
+                            "distance": 0.16705545783042908
+                        }
+                    ]
+                }
+            ]
+        },
+        "B": {
+            "top_k": 5,
+            "summary": {
+                "total_cases": 5,
+                "hit_rate": 1.0,
+                "mrr": 1.0,
+                "average_retrieved_chunks": 5.0,
+                "average_precision": 0.2,
+                "average_duplicate_rate": 0.0,
+                "source_distribution": {
+                    "Labor_Standards_Act.pdf": {
+                        "count": 23,
+                        "average_ratio": 0.9199999999999999
+                    },
+                    "Labor_Retirement_Pensions_Act.pdf": {
+                        "count": 2,
+                        "average_ratio": 0.08
+                    }
+                }
+            },
+            "results": [
+                {
+                    "question": "依照勞動基準法，一般勞工每日及每週的正常工作時間上限是多少？",
+                    "expected_source": "Labor_Standards_Act.pdf",
+                    "expected_article": "第30條",
+                    "top_k": 5,
+                    "metrics": {
+                        "hit": true,
+                        "reciprocal_rank": 1.0,
+                        "first_relevant_rank": 1,
+                        "relevant_count": 1,
+                        "retrieved_count": 5,
+                        "precision_at_k": 0.2
+                    },
+                    "duplicate_analysis": {
+                        "total_chunks": 5,
+                        "unique_chunks": 5,
+                        "duplicate_count": 0,
+                        "duplicate_rate": 0.0
+                    },
+                    "source_distribution": {
+                        "Labor_Standards_Act.pdf": {
+                            "count": 5,
+                            "ratio": 1.0
+                        }
+                    },
+                    "hit": true,
+                    "reciprocal_rank": 1.0,
+                    "first_relevant_rank": 1,
+                    "retrieved_count": 5,
+                    "retrieved_items": [
+                        {
+                            "rank": 1,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 30 條",
+                            "distance": 0.14299044013023376
+                        },
+                        {
+                            "rank": 2,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 47 條",
+                            "distance": 0.1711134910583496
+                        },
+                        {
+                            "rank": 3,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "Chunk 1",
+                            "distance": 0.1827467978000641
+                        },
+                        {
+                            "rank": 4,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 32 條",
+                            "distance": 0.18811924755573273
+                        },
+                        {
+                            "rank": 5,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 36 條",
+                            "distance": 0.19345320761203766
+                        }
+                    ]
+                },
+                {
+                    "question": "雇主要求勞工平日加班，延長工作時間在前2小時內及再延長2小時內，加班費應如何計算？",
+                    "expected_source": "Labor_Standards_Act.pdf",
+                    "expected_article": "第24條",
+                    "top_k": 5,
+                    "metrics": {
+                        "hit": true,
+                        "reciprocal_rank": 1.0,
+                        "first_relevant_rank": 1,
+                        "relevant_count": 1,
+                        "retrieved_count": 5,
+                        "precision_at_k": 0.2
+                    },
+                    "duplicate_analysis": {
+                        "total_chunks": 5,
+                        "unique_chunks": 5,
+                        "duplicate_count": 0,
+                        "duplicate_rate": 0.0
+                    },
+                    "source_distribution": {
+                        "Labor_Standards_Act.pdf": {
+                            "count": 5,
+                            "ratio": 1.0
+                        }
+                    },
+                    "hit": true,
+                    "reciprocal_rank": 1.0,
+                    "first_relevant_rank": 1,
+                    "retrieved_count": 5,
+                    "retrieved_items": [
+                        {
+                            "rank": 1,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 24 條",
+                            "distance": 0.12371271848678589
+                        },
+                        {
+                            "rank": 2,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 32 條",
+                            "distance": 0.17154477536678314
+                        },
+                        {
+                            "rank": 3,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 30 條",
+                            "distance": 0.19832363724708557
+                        },
+                        {
+                            "rank": 4,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第三十六條",
+                            "distance": 0.20936110615730286
+                        },
+                        {
+                            "rank": 5,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 42 條",
+                            "distance": 0.20936164259910583
+                        }
+                    ]
+                },
+                {
+                    "question": "一般勞工每7天應有幾天休息？例假與休息日有什麼差別？",
+                    "expected_source": "Labor_Standards_Act.pdf",
+                    "expected_article": "第36條",
+                    "top_k": 5,
+                    "metrics": {
+                        "hit": true,
+                        "reciprocal_rank": 1.0,
+                        "first_relevant_rank": 1,
+                        "relevant_count": 1,
+                        "retrieved_count": 5,
+                        "precision_at_k": 0.2
+                    },
+                    "duplicate_analysis": {
+                        "total_chunks": 5,
+                        "unique_chunks": 5,
+                        "duplicate_count": 0,
+                        "duplicate_rate": 0.0
+                    },
+                    "source_distribution": {
+                        "Labor_Standards_Act.pdf": {
+                            "count": 5,
+                            "ratio": 1.0
+                        }
+                    },
+                    "hit": true,
+                    "reciprocal_rank": 1.0,
+                    "first_relevant_rank": 1,
+                    "retrieved_count": 5,
+                    "retrieved_items": [
+                        {
+                            "rank": 1,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 36 條",
+                            "distance": 0.11614511907100677
+                        },
+                        {
+                            "rank": 2,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第三十六條",
+                            "distance": 0.16255146265029907
+                        },
+                        {
+                            "rank": 3,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 35 條",
+                            "distance": 0.1908048689365387
+                        },
+                        {
+                            "rank": 4,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 34 條",
+                            "distance": 0.19173428416252136
+                        },
+                        {
+                            "rank": 5,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 37 條",
+                            "distance": 0.20516347885131836
+                        }
+                    ]
+                },
+                {
+                    "question": "勞工在同一雇主處工作滿6個月但未滿1年，可以享有幾天特別休假？",
+                    "expected_source": "Labor_Standards_Act.pdf",
+                    "expected_article": "第38條",
+                    "top_k": 5,
+                    "metrics": {
+                        "hit": true,
+                        "reciprocal_rank": 1.0,
+                        "first_relevant_rank": 1,
+                        "relevant_count": 1,
+                        "retrieved_count": 5,
+                        "precision_at_k": 0.2
+                    },
+                    "duplicate_analysis": {
+                        "total_chunks": 5,
+                        "unique_chunks": 5,
+                        "duplicate_count": 0,
+                        "duplicate_rate": 0.0
+                    },
+                    "source_distribution": {
+                        "Labor_Standards_Act.pdf": {
+                            "count": 4,
+                            "ratio": 0.8
+                        },
+                        "Labor_Retirement_Pensions_Act.pdf": {
+                            "count": 1,
+                            "ratio": 0.2
+                        }
+                    },
+                    "hit": true,
+                    "reciprocal_rank": 1.0,
+                    "first_relevant_rank": 1,
+                    "retrieved_count": 5,
+                    "retrieved_items": [
+                        {
+                            "rank": 1,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 38 條",
+                            "distance": 0.11526285111904144
+                        },
+                        {
+                            "rank": 2,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第三十六條",
+                            "distance": 0.19294314086437225
+                        },
+                        {
+                            "rank": 3,
+                            "source": "Labor_Retirement_Pensions_Act.pdf",
+                            "article": "第十三條",
+                            "distance": 0.20001789927482605
+                        },
+                        {
+                            "rank": 4,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 36 條",
+                            "distance": 0.20031842589378357
+                        },
+                        {
+                            "rank": 5,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 16 條",
+                            "distance": 0.20194251835346222
+                        }
+                    ]
+                },
+                {
+                    "question": "雇主因符合勞動基準法第11條所定事由終止勞動契約時，勞工已工作2年但未滿3年，應提前多久預告？若未依法預告，雇主應如何處理？",
+                    "expected_source": "Labor_Standards_Act.pdf",
+                    "expected_article": "第16條",
+                    "top_k": 5,
+                    "metrics": {
+                        "hit": true,
+                        "reciprocal_rank": 1.0,
+                        "first_relevant_rank": 1,
+                        "relevant_count": 1,
+                        "retrieved_count": 5,
+                        "precision_at_k": 0.2
+                    },
+                    "duplicate_analysis": {
+                        "total_chunks": 5,
+                        "unique_chunks": 5,
+                        "duplicate_count": 0,
+                        "duplicate_rate": 0.0
+                    },
+                    "source_distribution": {
+                        "Labor_Standards_Act.pdf": {
+                            "count": 4,
+                            "ratio": 0.8
+                        },
+                        "Labor_Retirement_Pensions_Act.pdf": {
+                            "count": 1,
+                            "ratio": 0.2
+                        }
+                    },
+                    "hit": true,
+                    "reciprocal_rank": 1.0,
+                    "first_relevant_rank": 1,
+                    "retrieved_count": 5,
+                    "retrieved_items": [
+                        {
+                            "rank": 1,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 16 條",
+                            "distance": 0.11643554270267487
+                        },
+                        {
+                            "rank": 2,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 11 條",
+                            "distance": 0.14228831231594086
+                        },
+                        {
+                            "rank": 3,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 15 條",
+                            "distance": 0.16705545783042908
+                        },
+                        {
+                            "rank": 4,
+                            "source": "Labor_Standards_Act.pdf",
+                            "article": "第 12 條",
+                            "distance": 0.17325210571289062
+                        },
+                        {
+                            "rank": 5,
+                            "source": "Labor_Retirement_Pensions_Act.pdf",
+                            "article": "第十三條",
+                            "distance": 0.17638777196407318
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

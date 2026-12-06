@@ -1,0 +1,28 @@
+
+[
+  {
+    "question": "依照勞動基準法，一般勞工每日及每週的正常工作時間上限是多少？",
+    "expected_source": "Labor_Standards_Act.pdf",
+    "expected_article": "第30條"
+  },
+  {
+    "question": "雇主要求勞工平日加班，延長工作時間在前2小時內及再延長2小時內，加班費應如何計算？",
+    "expected_source": "Labor_Standards_Act.pdf",
+    "expected_article": "第24條"
+  },
+  {
+    "question": "一般勞工每7天應有幾天休息？例假與休息日有什麼差別？",
+    "expected_source": "Labor_Standards_Act.pdf",
+    "expected_article": "第36條"
+  },
+  {
+    "question": "勞工在同一雇主處工作滿6個月但未滿1年，可以享有幾天特別休假？",
+    "expected_source": "Labor_Standards_Act.pdf",
+    "expected_article": "第38條"
+  },
+  {
+    "question": "雇主因符合勞動基準法第11條所定事由終止勞動契約時，勞工已工作2年但未滿3年，應提前多久預告？若未依法預告，雇主應如何處理？",
+    "expected_source": "Labor_Standards_Act.pdf",
+    "expected_article": "第16條"
+  }
+]

@@ -1,47 +1,122 @@
 {
   "summary": {
-    "total_cases": 3,
+    "total_cases": 5,
     "metrics": {
       "answer_relevance": {
-        "evaluated_cases": 2,
-        "average_score": 4.5
+        "evaluated_cases": 4,
+        "average_score": 5.0
       },
       "faithfulness": {
         "evaluated_cases": 2,
-        "average_score": 0.9
+        "average_score": 1.0
       },
       "context_relevance": {
-        "evaluated_cases": 2,
-        "average_score": 0.8
+        "evaluated_cases": 3,
+        "average_score": 0.407
       },
       "citation_validity": {
-        "evaluated_cases": 3,
-        "average_score": 0.5
+        "evaluated_cases": 4,
+        "average_score": 0.0
       }
     }
   },
   "results": [
     {
-      "question": "勞工正常工作時間一天最多幾小時？",
-      "answer_relevance": 5,
+      "question": "依照勞動基準法，一般勞工每日及每週的正常工作時間上限是多少？",
+      "expected_answer": "依勞動基準法第30條，一般情況下，勞工正常工作時間每日不得超過8小時，每週不得超過40小時。但法律對特定工時制度另有規定，符合條件時可能採用不同的工時分配方式。",
+      "source": "勞動基準法第30條",
+      "answer": "根據《勞動基準法》第 30 條第 1 項規定，一般勞工的正常工作時間上限為：\n\n* **每日**不得超過 **8 小時**\n* **每週**不得超過 **40 小時**",
+      "retrieved_sources": [
+        {
+          "source_id": "Labor_Standards_Act.pdf",
+          "text": "第 30 條\n1   勞工正常工作時間，每日不得超過八小時，每週不得超過四十小時。\n2   前項正常工作時間，雇主經工會同意，如事業單位無工會者，經勞資會議同意後，得將其二週內\n二日之正常工作時數，分配於其他工作日。其分配於其他工作日之時數，每日不得超過二小時。\n但每週工作總時數不得超過四十八小時。\n3   第一項正常工作時間，雇主經工會同意，如事業單位無工會者，經勞資會議同意後，得將八週內\n之正常工作時數加以分配。但每日正常工作時間不得超過八小時，每週工作總時數不得超過四十\n八小時。\n4   前二項規定，僅適用於經中央主管機關指定之行業。\n5   雇主應置備勞工出勤紀錄，並保存五年。\n6   前項出勤紀錄，應逐日記載勞工出勤情形至分鐘為止。勞工向雇主申請其出勤紀錄副本或影本時，\n雇主不得拒絕。\n7   雇主不得以第一項正常工作時間之修正，作為減少勞工工資之事由。\n8   第一項至第三項及第三十條之一之正常工作時間，雇主得視勞工照顧家庭成員需要，允許勞工於\n不變更每日正常工作時數下，在一小時範圍內，彈性調整工作開始及終止之時間。\n第 30-1 條\n1   中央主管機關指定之行業，雇主經工會同意，如事業單位無工會者，經勞資會議同意後，其工作\n時間得依下列原則變更：\n一、四週內正常工作時數分配於其他工作日之時數，每日不得超過二小時，不受前條第二項至第\n四項規定之限制。\n二、當日正常工作時間達十小時者，其延長之工作時間不得超過二小時。\n三、女性勞工，除妊娠或哺乳期間者外，於夜間工作，不受第四十九條第一項之限制。但雇主應\n提供必要之安全衛生設施。\n2   依中華民國八十五年十二月二十七日修正施行前第三條規定適用本法之行業，除第一項第一款之\n農、林、漁、牧業外，均不適用前項規定。"
+        }
+      ],
+      "answer_relevance": 5.0,
+      "faithfulness": null,
+      "context_relevance": 0.444,
+      "citation_validity": 0.0,
+      "errors": {
+        "faithfulness": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      }
+    },
+    {
+      "question": "雇主要求勞工平日加班，延長工作時間在前2小時內及再延長2小時內，加班費應如何計算？",
+      "expected_answer": "依勞動基準法第24條，平日延長工作時間在2小時以內者，按平日每小時工資額加給三分之一以上；再延長工作時間在2小時以內者，按平日每小時工資額加給三分之二以上。實際計算仍須依適用的工時制度及法定規定判斷。",
+      "source": "勞動基準法第24條",
+      "answer": "根據《勞動基準法》第 24 條第 1 項規定，雇主於平日要求勞工延長工作時間（加班）時，加班費計算標準如下：\n\n1. **延長工作時間在 2 小時以內者**：按平日每小時工資額加給**三分之一以上**（即發給至少 $1 + \\frac{1}{3}$ 倍工資）。\n2. **再延長工作時間在 2 小時以內者**：按平日每小時工資額加給**三分之二以上**（即發給至少 $1 + \\frac{2}{3}$ 倍工資）。",
+      "retrieved_sources": [
+        {
+          "source_id": "Labor_Standards_Act.pdf",
+          "text": "第 24 條\n1   雇主延長勞工工作時間者，其延長工作時間之工資，依下列標準加給：\n一、延長工作時間在二小時以內者，按平日每小時工資額加給三分之一以上。\n二、再延長工作時間在二小時以內者，按平日每小時工資額加給三分之二以上。\n三、依第三十二條第四項規定，延長工作時間者，按平日每小時工資額加倍發給。\n2   雇主使勞工於第三十六條所定休息日工作，工作時間在二小時以內者，其工資按平日每小時工資\n額另再加給一又三分之一以上；工作二小時後再繼續工作者，按平日每小時工資額另再加給一又\n三分之二以上。"
+        }
+      ],
+      "answer_relevance": 5.0,
+      "faithfulness": null,
+      "context_relevance": 0.444,
+      "citation_validity": 0.0,
+      "errors": {
+        "faithfulness": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      }
+    },
+    {
+      "question": "一般勞工每7天應有幾天休息？例假與休息日有什麼差別？",
+      "expected_answer": "依勞動基準法第36條，一般情況下，勞工每7日中應有2日休息，其中1日為例假、1日為休息日。例假與休息日的法律性質不同，雇主安排出勤的條件及工資計算規定也不同；特定工時制度或法定例外情形應另行判斷。",
+      "source": "勞動基準法第36條",
+      "answer": "根據提供的文件內容回答如下：\n\n1. **每 7 天的休息天數：**\n   一般勞工每 7 日中應有 **2 日** 的休息（其中 1 日為例假，1 日為休息日）。\n\n2. **例假與休息日的差別：**\n   根據文件內容，兩者的主要差異在於**出勤彈性與調整限制**：\n   * **休息日：** 雇主若使勞工於休息日工作，其工作時間必須計入延長工作時間（加班）總數中（天災、事變或突發事件除外）。\n   * **例假：** 規定較為嚴格。只有經中央主管機關指定的行業，且經工會或勞資會議同意（僱用 30 人以上者需報備查）後，才得於每 7 日的週期內調整例假。",
+      "retrieved_sources": [
+        {
+          "source_id": "Labor_Standards_Act.pdf",
+          "text": "第 36 條\n1   勞工每七日中應有二日之休息，其中一日為例假，一日為休息日。\n2   雇主有下列情形之一，不受前項規定之限制：\n一、依第三十條第二項規定變更正常工作時間者，勞工每七日中至少應有一日之例假，每二週內\n之例假及休息日至少應有四日。\n二、依第三十條第三項規定變更正常工作時間者，勞工每七日中至少應有一日之例假，每八週內\n之例假及休息日至少應有十六日。\n三、依第三十條之一規定變更正常工作時間者，勞工每二週內至少應有二日之例假，每四週內之\n例假及休息日至少應有八日。\n3   雇主使勞工於休息日工作之時間，計入第三十二條第二項所定延長工作時間總數。但因天災、事\n變或突發事件，雇主有使勞工於休息日工作之必要者，其工作時數不受第三十二條第二項規定之\n限制。\n4   經中央目的事業主管機關同意，且經中央主管機關指定之行業，雇主得將第一項、第二項第一款\n及第二款所定之例假，於每七日之週期內調整之。\n5   前項所定例假之調整，應經工會同意，如事業單位無工會者，經勞資會議同意後，始得為之。雇\n主僱用勞工人數在三十人以上者，應報當地主管機關備查。"
+        }
+      ],
+      "answer_relevance": 5.0,
       "faithfulness": 1.0,
-      "context_relevance": 0.9,
-      "citation_validity": 1.0
+      "context_relevance": 0.333,
+      "citation_validity": 0.0,
+      "errors": {}
     },
     {
-      "question": "勞工一週正常工作時間最多幾小時？",
-      "answer_relevance": 4,
-      "faithfulness": 0.8,
-      "context_relevance": 0.7,
-      "citation_validity": 0.5
+      "question": "勞工在同一雇主處工作滿6個月但未滿1年，可以享有幾天特別休假？",
+      "expected_answer": "依勞動基準法第38條，勞工在同一雇主或事業單位繼續工作滿6個月以上、未滿1年者，應享有3日特別休假。",
+      "source": "勞動基準法第38條",
+      "answer": "根據《勞動基準法》第 38 條規定，勞工在同一雇主或事業單位繼續工作滿 **六個月以上一年未滿者**，應給予 **3 日** 的特別休假。",
+      "retrieved_sources": [
+        {
+          "source_id": "Labor_Standards_Act.pdf",
+          "text": "第 38 條\n1   勞工在同一雇主或事業單位，繼續工作滿一定期間者，應依下列規定給予特別休假：\n一、六個月以上一年未滿者，三日。\n二、一年以上二年未滿者，七日。\n三、二年以上三年未滿者，十日。\n四、三年以上五年未滿者，每年十四日。\n五、五年以上十年未滿者，每年十五日。\n六、十年以上者，每一年加給一日，加至三十日為止。\n2   前項之特別休假期日，由勞工排定之。但雇主基於企業經營上之急迫需求或勞工因個人因素，得\n與他方協商調整。\n3   雇主應於勞工符合第一項所定之特別休假條件時，告知勞工依前二項規定排定特別休假。\n4   勞工之特別休假，因年度終結或契約終止而未休之日數，雇主應發給工資。但年度終結未休之日\n數，經勞雇雙方協商遞延至次一年度實施者，於次一年度終結或契約終止仍未休之日數，雇主應\n發給工資。\n5   雇主應將勞工每年特別休假之期日及未休之日數所發給之工資數額，記載於第二十三條所定之勞\n工工資清冊，並每年定期將其內容以書面通知勞工。\n6   勞工依本條主張權利時，雇主如認為其權利不存在，應負舉證責任。"
+        },
+        {
+          "source_id": "Labor_Retirement_Pensions_Act.pdf",
+          "text": "第十三條但書、第十四條及第二十條或職業災害勞工保護法第二十三條、第二十四條規定終止時，\n其資遣費由雇主按其工作年資，每滿一年發給二分之一個月之平均工資，未滿一年者，以比例計\n給；最高以發給六個月平均工資為限，不適用勞動基準法第十七條之規定。\n2   依前項規定計算之資遣費，應於終止勞動契約後三十日內發給。\n3   選擇繼續適用勞動基準法退休金規定之勞工，其資遣費與退休金依同法第十七條、第五十五條及"
+        }
+      ],
+      "answer_relevance": 5.0,
+      "faithfulness": 1.0,
+      "context_relevance": null,
+      "citation_validity": 0.0,
+      "errors": {
+        "context_relevance": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h26m50.881383296s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '80810s'}]}}"
+      }
     },
     {
-      "question": "超出正常工時如何處理？",
+      "question": "雇主因符合勞動基準法第11條所定事由終止勞動契約時，勞工已工作2年但未滿3年，應提前多久預告？若未依法預告，雇主應如何處理？",
+      "expected_answer": "依勞動基準法第16條，勞工繼續工作1年以上、3年未滿者，雇主應於10日前預告。因此，工作2年但未滿3年的勞工，依法應提前20日預告。若雇主未依規定期間預告而終止契約，應給付預告期間的工資。此規定適用於法律所定須預告終止的情形。",
+      "source": "勞動基準法第16條",
+      "answer": null,
+      "retrieved_sources": [
+        {
+          "source_id": "Labor_Standards_Act.pdf",
+          "text": "第 16 條\n1   雇主依第十一條或第十三條但書規定終止勞動契約者，其預告期間依左列各款之規定：\n一、繼續工作三個月以上一年未滿者，於十日前預告之。\n二、繼續工作一年以上三年未滿者，於二十日前預告之。\n三、繼續工作三年以上者，於三十日前預告之。\n2   勞工於接到前項預告後，為另謀工作得於工作時間請假外出。其請假時數，每星期不得超過二日\n之工作時間，請假期間之工資照給。\n3   雇主未依第一項規定期間預告而終止契約者，應給付預告期間之工資。"
+        }
+      ],
       "answer_relevance": null,
       "faithfulness": null,
       "context_relevance": null,
-      "citation_validity": 0.0,
-      "error": "尚未執行模型評估"
+      "citation_validity": null,
+      "errors": {
+        "generation": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 22h26m50.308586578s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '80810s'}]}}"
+      }
     }
   ]
 }
