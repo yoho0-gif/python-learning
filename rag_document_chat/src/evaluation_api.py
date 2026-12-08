@@ -3,6 +3,8 @@ import uuid
 
 
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import JSONResponse
 
 from logging_config import logger
 from pydantic import BaseModel, Field
@@ -26,6 +28,103 @@ app = FastAPI(
     description="Evaluate relevance, faithfulness and citations.",
     version="1.0.0",
 )
+
+# ---------- Global Exception Handlers ----------
+
+def get_request_id(request: Request):
+    return getattr(
+        request.state,
+        "request_id",
+        "unknown",
+    )
+
+
+@app.exception_handler(HTTPException)
+async def http_exception_handler(
+    request: Request,
+    exc: HTTPException,
+):
+    request_id = get_request_id(request)
+
+    logger.warning(
+        f"HTTP EXCEPTION | "
+        f"request_id={request_id} | "
+        f"status_code={exc.status_code} | "
+        f"detail={exc.detail}"
+    )
+
+    return JSONResponse(
+        status_code=exc.status_code,
+        content={
+            "error": {
+                "code": "HTTP_ERROR",
+                "message": str(exc.detail),
+            },
+            "request_id": request_id,
+        },
+        headers=exc.headers,
+    )
+
+
+@app.exception_handler(RequestValidationError)
+async def validation_exception_handler(
+    request: Request,
+    exc: RequestValidationError,
+):
+    request_id = get_request_id(request)
+
+    logger.warning(
+        f"VALIDATION ERROR | "
+        f"request_id={request_id} | "
+        f"errors={exc.errors()}"
+    )
+
+    return JSONResponse(
+        status_code=422,
+        content={
+            "error": {
+                "code": "VALIDATION_ERROR",
+                "message": "Request data validation failed.",
+                "details": [
+                    {
+                        "location": error["loc"],
+                        "message": error["msg"],
+                        "type": error["type"],
+                    }
+                    for error in exc.errors()
+                ],
+            },
+            "request_id": request_id,
+        },
+    )
+
+
+@app.exception_handler(Exception)
+async def global_exception_handler(
+    request: Request,
+    exc: Exception,
+):
+    request_id = get_request_id(request)
+
+    logger.exception(
+        f"UNHANDLED EXCEPTION | "
+        f"request_id={request_id} | "
+        f"error_type={type(exc).__name__}"
+    )
+
+    return JSONResponse(
+        status_code=500,
+        content={
+            "error": {
+                "code": "INTERNAL_SERVER_ERROR",
+                "message": "An unexpected server error occurred.",
+            },
+            "request_id": request_id,
+        },
+        headers={
+            "X-Request-ID": request_id,
+        },
+    )
 
 @app.middleware("http")
 async def logging_middleware(request: Request, call_next):

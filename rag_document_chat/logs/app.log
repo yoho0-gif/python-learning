@@ -80,3 +80,566 @@ ZeroDivisionError: division by zero
 2026-12-06 16:50:30 | INFO | rag_app | REQUEST START | request_id=5c514dd2-6e13-4051-9b5c-7f918913ef59 | method=POST | path=/evaluate/relevance
 2026-12-06 16:50:35 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/relevance | request_id=5c514dd2-6e13-4051-9b5c-7f918913ef59 | elapsed_time=4.6933s
 2026-12-06 16:50:35 | INFO | rag_app | REQUEST END | request_id=5c514dd2-6e13-4051-9b5c-7f918913ef59 | status_code=200 | process_time=4.6958s
+2026-12-08 21:16:20 | INFO | rag_app | REQUEST START | request_id=66d2ed39-823e-4d99-93f4-0066b67809bb | method=GET | path=/docs
+2026-12-08 21:16:20 | INFO | rag_app | REQUEST END | request_id=66d2ed39-823e-4d99-93f4-0066b67809bb | status_code=200 | process_time=0.0015s
+2026-12-08 21:16:20 | INFO | rag_app | REQUEST START | request_id=c1c89775-e98b-47dd-a9b1-4a85890132f5 | method=GET | path=/openapi.json
+2026-12-08 21:16:20 | INFO | rag_app | REQUEST END | request_id=c1c89775-e98b-47dd-a9b1-4a85890132f5 | status_code=200 | process_time=0.0188s
+2026-12-08 21:17:49 | INFO | rag_app | REQUEST START | request_id=5966f637-c23d-4ab7-84d2-baf73979acf2 | method=POST | path=/evaluate/context
+2026-12-08 21:17:49 | WARNING | rag_app | VALIDATION ERROR | request_id=5966f637-c23d-4ab7-84d2-baf73979acf2 | errors=[{'type': 'too_short', 'loc': ('body', 'contexts'), 'msg': 'List should have at least 1 item after validation, not 0', 'input': [], 'ctx': {'field_type': 'List', 'min_length': 1, 'actual_length': 0}}]
+2026-12-08 21:17:49 | INFO | rag_app | REQUEST END | request_id=5966f637-c23d-4ab7-84d2-baf73979acf2 | status_code=422 | process_time=0.0044s
+2026-12-08 21:24:49 | INFO | rag_app | REQUEST START | request_id=9f95ba42-a1ac-437f-bb91-75c811cf5f97 | method=GET | path=/docs
+2026-12-08 21:24:49 | INFO | rag_app | REQUEST END | request_id=9f95ba42-a1ac-437f-bb91-75c811cf5f97 | status_code=200 | process_time=0.0013s
+2026-12-08 21:24:49 | INFO | rag_app | REQUEST START | request_id=b3b11f73-2362-4276-9b8b-e6a3cd272e34 | method=GET | path=/openapi.json
+2026-12-08 21:24:49 | INFO | rag_app | REQUEST END | request_id=b3b11f73-2362-4276-9b8b-e6a3cd272e34 | status_code=200 | process_time=0.0134s
+2026-12-08 21:25:05 | INFO | rag_app | REQUEST START | request_id=44e2b0ae-b7e2-4878-8879-2c3c5b7f8986 | method=POST | path=/evaluate/context
+2026-12-08 21:25:05 | WARNING | rag_app | VALIDATION ERROR | request_id=44e2b0ae-b7e2-4878-8879-2c3c5b7f8986 | errors=[{'type': 'too_short', 'loc': ('body', 'contexts'), 'msg': 'List should have at least 1 item after validation, not 0', 'input': [], 'ctx': {'field_type': 'List', 'min_length': 1, 'actual_length': 0}}]
+2026-12-08 21:25:05 | INFO | rag_app | REQUEST END | request_id=44e2b0ae-b7e2-4878-8879-2c3c5b7f8986 | status_code=422 | process_time=0.0026s
+2026-12-08 21:25:06 | INFO | rag_app | REQUEST START | request_id=be61c426-44f3-4373-9a09-d16942850e3d | method=POST | path=/evaluate/context
+2026-12-08 21:25:06 | WARNING | rag_app | VALIDATION ERROR | request_id=be61c426-44f3-4373-9a09-d16942850e3d | errors=[{'type': 'too_short', 'loc': ('body', 'contexts'), 'msg': 'List should have at least 1 item after validation, not 0', 'input': [], 'ctx': {'field_type': 'List', 'min_length': 1, 'actual_length': 0}}]
+2026-12-08 21:25:06 | INFO | rag_app | REQUEST END | request_id=be61c426-44f3-4373-9a09-d16942850e3d | status_code=422 | process_time=0.0018s
+2026-12-08 21:25:48 | INFO | rag_app | REQUEST START | request_id=29b19427-af79-46be-abca-ea3cbf2b2974 | method=GET | path=/debug/http-error
+2026-12-08 21:25:48 | WARNING | rag_app | HTTP EXCEPTION | request_id=29b19427-af79-46be-abca-ea3cbf2b2974 | status_code=503 | detail=Day 43 HTTPException Test
+2026-12-08 21:25:48 | INFO | rag_app | REQUEST END | request_id=29b19427-af79-46be-abca-ea3cbf2b2974 | status_code=503 | process_time=0.0027s
+2026-12-08 21:26:11 | INFO | rag_app | REQUEST START | request_id=1e4163d4-8dd4-4aa7-9b0d-d1f27930a29f | method=GET | path=/debug/server-error
+2026-12-08 21:26:11 | ERROR | rag_app | REQUEST FAILED | request_id=1e4163d4-8dd4-4aa7-9b0d-d1f27930a29f | process_time=0.0014s
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 148, in logging_middleware
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 678, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 284, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 374, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+        _run_sync_endpoint, function=dependant.call, arguments=values
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\telemetry\_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 420, in debug_server_error
+    raise RuntimeError(
+        "Day 43 Global Exception Test"
+    )
+RuntimeError: Day 43 Global Exception Test
+2026-12-08 21:26:11 | ERROR | rag_app | UNHANDLED EXCEPTION | request_id=1e4163d4-8dd4-4aa7-9b0d-d1f27930a29f | error_type=RuntimeError
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 148, in logging_middleware
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 678, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 284, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 374, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+        _run_sync_endpoint, function=dependant.call, arguments=values
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2641, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1033, in run
+    result = context.run(func, *args)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\telemetry\_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 420, in debug_server_error
+    raise RuntimeError(
+        "Day 43 Global Exception Test"
+    )
+RuntimeError: Day 43 Global Exception Test
+2026-12-08 21:26:47 | INFO | rag_app | REQUEST START | request_id=eed1cba2-15c4-4f65-876a-650d289eb79d | method=GET | path=/docs
+2026-12-08 21:26:47 | INFO | rag_app | REQUEST END | request_id=eed1cba2-15c4-4f65-876a-650d289eb79d | status_code=200 | process_time=0.0007s
+2026-12-08 21:26:47 | INFO | rag_app | REQUEST START | request_id=cc25b0bf-df5a-447f-910b-8aec45a23326 | method=GET | path=/openapi.json
+2026-12-08 21:26:47 | INFO | rag_app | REQUEST END | request_id=cc25b0bf-df5a-447f-910b-8aec45a23326 | status_code=200 | process_time=0.0185s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST START | request_id=01d56d1a-25a4-4887-9567-c7ce3e00fa94 | method=GET | path=/health
+2026-12-08 21:42:18 | INFO | rag_app | HEALTH CHECK SUCCESS | request_id=01d56d1a-25a4-4887-9567-c7ce3e00fa94
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST END | request_id=01d56d1a-25a4-4887-9567-c7ce3e00fa94 | status_code=200 | process_time=0.0026s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST START | request_id=dfd296cc-34bd-425c-bc4c-a274d8c2e785 | method=POST | path=/evaluate/relevance
+2026-12-08 21:42:18 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/relevance | request_id=dfd296cc-34bd-425c-bc4c-a274d8c2e785 | elapsed_time=0.0000s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST END | request_id=dfd296cc-34bd-425c-bc4c-a274d8c2e785 | status_code=200 | process_time=0.0021s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST START | request_id=89bdbac1-29b7-4c32-b9fa-330bbd9f162b | method=POST | path=/evaluate/faithfulness
+2026-12-08 21:42:18 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/faithfulness | request_id=89bdbac1-29b7-4c32-b9fa-330bbd9f162b | elapsed_time=0.0000s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST END | request_id=89bdbac1-29b7-4c32-b9fa-330bbd9f162b | status_code=200 | process_time=0.0017s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST START | request_id=af7b69f6-8591-489b-9902-5b55ae0311de | method=POST | path=/evaluate/context
+2026-12-08 21:42:18 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/context | request_id=af7b69f6-8591-489b-9902-5b55ae0311de | elapsed_time=0.0000s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST END | request_id=af7b69f6-8591-489b-9902-5b55ae0311de | status_code=200 | process_time=0.0019s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST START | request_id=fe0abc92-668b-4269-95c0-352682c8ba0f | method=POST | path=/evaluate/citation
+2026-12-08 21:42:18 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/citation | request_id=fe0abc92-668b-4269-95c0-352682c8ba0f | elapsed_time=0.0001s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST END | request_id=fe0abc92-668b-4269-95c0-352682c8ba0f | status_code=200 | process_time=0.0021s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST START | request_id=d68a05b4-fbdb-4bf7-975c-216d4e70145c | method=POST | path=/evaluate/context
+2026-12-08 21:42:18 | WARNING | rag_app | VALIDATION ERROR | request_id=d68a05b4-fbdb-4bf7-975c-216d4e70145c | errors=[{'type': 'too_short', 'loc': ('body', 'contexts'), 'msg': 'List should have at least 1 item after validation, not 0', 'input': [], 'ctx': {'field_type': 'List', 'min_length': 1, 'actual_length': 0}}]
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST END | request_id=d68a05b4-fbdb-4bf7-975c-216d4e70145c | status_code=422 | process_time=0.0022s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST START | request_id=a27202b4-a802-4d2a-89bd-8d50299ac8dd | method=POST | path=/evaluate/relevance
+2026-12-08 21:42:18 | ERROR | rag_app | ENDPOINT FAILED | endpoint=/evaluate/relevance | request_id=a27202b4-a802-4d2a-89bd-8d50299ac8dd | elapsed_time=0.0000s
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 238, in evaluate_relevance
+    result = evaluate_answer_relevance(
+        question=request.question,
+        answer=request.answer,
+    )
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\tests\test_evaluation_api.py", line 176, in mock_evaluate
+    raise ValueError("Test service error")
+ValueError: Test service error
+2026-12-08 21:42:18 | WARNING | rag_app | HTTP EXCEPTION | request_id=a27202b4-a802-4d2a-89bd-8d50299ac8dd | status_code=503 | detail=Relevance evaluation service unavailable.
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST END | request_id=a27202b4-a802-4d2a-89bd-8d50299ac8dd | status_code=503 | process_time=0.0040s
+2026-12-08 21:42:18 | INFO | rag_app | REQUEST START | request_id=a43bfb90-da2d-4977-83b2-c748f422d708 | method=GET | path=/_test/unhandled-error
+2026-12-08 21:42:18 | ERROR | rag_app | REQUEST FAILED | request_id=a43bfb90-da2d-4977-83b2-c748f422d708 | process_time=0.0009s
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 148, in logging_middleware
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 678, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 284, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 372, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\tests\test_evaluation_api.py", line 205, in trigger_unhandled_error
+    raise RuntimeError("Test global exception")
+RuntimeError: Test global exception
+2026-12-08 21:42:18 | ERROR | rag_app | UNHANDLED EXCEPTION | request_id=a43bfb90-da2d-4977-83b2-c748f422d708 | error_type=RuntimeError
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 148, in logging_middleware
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 678, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 284, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 372, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\tests\test_evaluation_api.py", line 205, in trigger_unhandled_error
+    raise RuntimeError("Test global exception")
+RuntimeError: Test global exception
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST START | request_id=690b9a31-97f2-41a4-b28c-3cfd7182f9b9 | method=GET | path=/health
+2026-12-08 21:42:45 | INFO | rag_app | HEALTH CHECK SUCCESS | request_id=690b9a31-97f2-41a4-b28c-3cfd7182f9b9
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST END | request_id=690b9a31-97f2-41a4-b28c-3cfd7182f9b9 | status_code=200 | process_time=0.0039s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST START | request_id=87cb9560-03b5-4fb1-b11f-3595b2085ada | method=POST | path=/evaluate/relevance
+2026-12-08 21:42:45 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/relevance | request_id=87cb9560-03b5-4fb1-b11f-3595b2085ada | elapsed_time=0.0000s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST END | request_id=87cb9560-03b5-4fb1-b11f-3595b2085ada | status_code=200 | process_time=0.0023s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST START | request_id=520fa45e-be92-48bd-9c30-c2f3a5b96b1c | method=POST | path=/evaluate/faithfulness
+2026-12-08 21:42:45 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/faithfulness | request_id=520fa45e-be92-48bd-9c30-c2f3a5b96b1c | elapsed_time=0.0000s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST END | request_id=520fa45e-be92-48bd-9c30-c2f3a5b96b1c | status_code=200 | process_time=0.0019s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST START | request_id=fcaf1013-5e51-4280-9733-c97bdf4ef551 | method=POST | path=/evaluate/context
+2026-12-08 21:42:45 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/context | request_id=fcaf1013-5e51-4280-9733-c97bdf4ef551 | elapsed_time=0.0000s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST END | request_id=fcaf1013-5e51-4280-9733-c97bdf4ef551 | status_code=200 | process_time=0.0026s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST START | request_id=cbd72cc6-0560-4c8c-92be-cd452bab1cc3 | method=POST | path=/evaluate/citation
+2026-12-08 21:42:45 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/citation | request_id=cbd72cc6-0560-4c8c-92be-cd452bab1cc3 | elapsed_time=0.0001s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST END | request_id=cbd72cc6-0560-4c8c-92be-cd452bab1cc3 | status_code=200 | process_time=0.0023s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST START | request_id=acec237f-49ec-457f-8169-6408a8996435 | method=POST | path=/evaluate/context
+2026-12-08 21:42:45 | WARNING | rag_app | VALIDATION ERROR | request_id=acec237f-49ec-457f-8169-6408a8996435 | errors=[{'type': 'too_short', 'loc': ('body', 'contexts'), 'msg': 'List should have at least 1 item after validation, not 0', 'input': [], 'ctx': {'field_type': 'List', 'min_length': 1, 'actual_length': 0}}]
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST END | request_id=acec237f-49ec-457f-8169-6408a8996435 | status_code=422 | process_time=0.0010s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST START | request_id=6f41c07f-0b20-4e8d-ab87-5f8ceaa94d37 | method=POST | path=/evaluate/relevance
+2026-12-08 21:42:45 | ERROR | rag_app | ENDPOINT FAILED | endpoint=/evaluate/relevance | request_id=6f41c07f-0b20-4e8d-ab87-5f8ceaa94d37 | elapsed_time=0.0000s
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 238, in evaluate_relevance
+    result = evaluate_answer_relevance(
+        question=request.question,
+        answer=request.answer,
+    )
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\tests\test_evaluation_api.py", line 176, in mock_evaluate
+    raise ValueError("Test service error")
+ValueError: Test service error
+2026-12-08 21:42:45 | WARNING | rag_app | HTTP EXCEPTION | request_id=6f41c07f-0b20-4e8d-ab87-5f8ceaa94d37 | status_code=503 | detail=Relevance evaluation service unavailable.
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST END | request_id=6f41c07f-0b20-4e8d-ab87-5f8ceaa94d37 | status_code=503 | process_time=0.0034s
+2026-12-08 21:42:45 | INFO | rag_app | REQUEST START | request_id=6c55afe8-93ed-48db-9256-3b6a0c321d1e | method=GET | path=/_test/unhandled-error
+2026-12-08 21:42:45 | ERROR | rag_app | REQUEST FAILED | request_id=6c55afe8-93ed-48db-9256-3b6a0c321d1e | process_time=0.0006s
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 148, in logging_middleware
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 678, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 284, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 372, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\tests\test_evaluation_api.py", line 205, in trigger_unhandled_error
+    raise RuntimeError("Test global exception")
+RuntimeError: Test global exception
+2026-12-08 21:42:45 | ERROR | rag_app | UNHANDLED EXCEPTION | request_id=6c55afe8-93ed-48db-9256-3b6a0c321d1e | error_type=RuntimeError
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 148, in logging_middleware
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 678, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 284, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 372, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\tests\test_evaluation_api.py", line 205, in trigger_unhandled_error
+    raise RuntimeError("Test global exception")
+RuntimeError: Test global exception
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST START | request_id=ab98d69e-8b76-4b32-9d11-2ce55260c77b | method=GET | path=/health
+2026-12-08 21:43:04 | INFO | rag_app | HEALTH CHECK SUCCESS | request_id=ab98d69e-8b76-4b32-9d11-2ce55260c77b
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST END | request_id=ab98d69e-8b76-4b32-9d11-2ce55260c77b | status_code=200 | process_time=0.0041s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST START | request_id=c2e38e0a-07a0-461a-bcb1-89a16ab64fe6 | method=POST | path=/evaluate/relevance
+2026-12-08 21:43:04 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/relevance | request_id=c2e38e0a-07a0-461a-bcb1-89a16ab64fe6 | elapsed_time=0.0000s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST END | request_id=c2e38e0a-07a0-461a-bcb1-89a16ab64fe6 | status_code=200 | process_time=0.0025s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST START | request_id=90fde24c-a009-42a4-aad6-fdb798353b8b | method=POST | path=/evaluate/faithfulness
+2026-12-08 21:43:04 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/faithfulness | request_id=90fde24c-a009-42a4-aad6-fdb798353b8b | elapsed_time=0.0000s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST END | request_id=90fde24c-a009-42a4-aad6-fdb798353b8b | status_code=200 | process_time=0.0019s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST START | request_id=7364f43c-33ed-4445-b957-2169245296e5 | method=POST | path=/evaluate/context
+2026-12-08 21:43:04 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/context | request_id=7364f43c-33ed-4445-b957-2169245296e5 | elapsed_time=0.0000s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST END | request_id=7364f43c-33ed-4445-b957-2169245296e5 | status_code=200 | process_time=0.0031s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST START | request_id=3d480f75-3806-4253-ac31-238ef24ce582 | method=POST | path=/evaluate/citation
+2026-12-08 21:43:04 | INFO | rag_app | ENDPOINT SUCCESS | endpoint=/evaluate/citation | request_id=3d480f75-3806-4253-ac31-238ef24ce582 | elapsed_time=0.0001s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST END | request_id=3d480f75-3806-4253-ac31-238ef24ce582 | status_code=200 | process_time=0.0020s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST START | request_id=9c81d87c-8f9b-42e3-8b3e-a90d68fc6d9d | method=POST | path=/evaluate/context
+2026-12-08 21:43:04 | WARNING | rag_app | VALIDATION ERROR | request_id=9c81d87c-8f9b-42e3-8b3e-a90d68fc6d9d | errors=[{'type': 'too_short', 'loc': ('body', 'contexts'), 'msg': 'List should have at least 1 item after validation, not 0', 'input': [], 'ctx': {'field_type': 'List', 'min_length': 1, 'actual_length': 0}}]
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST END | request_id=9c81d87c-8f9b-42e3-8b3e-a90d68fc6d9d | status_code=422 | process_time=0.0012s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST START | request_id=a10348fe-4fa8-4878-ae76-d6e4bf94ab7a | method=POST | path=/evaluate/relevance
+2026-12-08 21:43:04 | ERROR | rag_app | ENDPOINT FAILED | endpoint=/evaluate/relevance | request_id=a10348fe-4fa8-4878-ae76-d6e4bf94ab7a | elapsed_time=0.0000s
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 238, in evaluate_relevance
+    result = evaluate_answer_relevance(
+        question=request.question,
+        answer=request.answer,
+    )
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\tests\test_evaluation_api.py", line 176, in mock_evaluate
+    raise ValueError("Test service error")
+ValueError: Test service error
+2026-12-08 21:43:04 | WARNING | rag_app | HTTP EXCEPTION | request_id=a10348fe-4fa8-4878-ae76-d6e4bf94ab7a | status_code=503 | detail=Relevance evaluation service unavailable.
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST END | request_id=a10348fe-4fa8-4878-ae76-d6e4bf94ab7a | status_code=503 | process_time=0.0062s
+2026-12-08 21:43:04 | INFO | rag_app | REQUEST START | request_id=86e28e03-ec3b-4084-aebd-7195e7bc3065 | method=GET | path=/_test/unhandled-error
+2026-12-08 21:43:04 | ERROR | rag_app | REQUEST FAILED | request_id=86e28e03-ec3b-4084-aebd-7195e7bc3065 | process_time=0.0009s
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 148, in logging_middleware
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 678, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 284, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 372, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\tests\test_evaluation_api.py", line 205, in trigger_unhandled_error
+    raise RuntimeError("Test global exception")
+RuntimeError: Test global exception
+2026-12-08 21:43:04 | ERROR | rag_app | UNHANDLED EXCEPTION | request_id=86e28e03-ec3b-4084-aebd-7195e7bc3065 | error_type=RuntimeError
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\telemetry\_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\src\evaluation_api.py", line 148, in logging_middleware
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 678, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\routing.py", line 284, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 152, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\User\Desktop\python-learning\.venv\Lib\site-packages\fastapi\routing.py", line 372, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\python-learning\rag_document_chat\tests\test_evaluation_api.py", line 205, in trigger_unhandled_error
+    raise RuntimeError("Test global exception")
+RuntimeError: Test global exception
